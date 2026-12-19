@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T19:42:32.819Z",
+  "generatedAt": "2026-12-19T22:55:21.605Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
       "temperature": -10,
       "weatherCode": 0,
-      "windSpeed": 2
+      "windSpeed": 3
     },
     "today": {
       "date": "2026-12-20",
@@ -215,6 +215,14 @@
     ],
     "chinaSociety": [
       {
+        "title": "2026，中国人能飞",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-20/10751829.shtml",
+        "summary": "2026",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/20/89a4e388a2204743b1d41fb0ee626f09.jpg",
+        "publishedAt": "2026-12-19T22:47:42.000Z",
+        "source": "中新网"
+      },
+      {
         "title": "今天，我们为什么需要社区景点？",
         "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml",
         "summary": "",
@@ -244,14 +252,6 @@
         "summary": "新华社兰州12月18日电(记者文静、郎兵兵、刘克英)“慢一点，再往左边挪挪！”一辆大货车刚停稳，吊车缓缓伸出长臂，一套活动板房随即腾空而起。几名工作人员赶忙上前，扶稳、调整、固定，再将板房装上等候的小货车。",
         "image": "",
         "publishedAt": "2026-12-19T13:49:56.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "北京东城将探索“物业+养老” 把助餐助浴等服务嵌入街巷邻里",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751749.shtml",
-        "summary": "中新网北京12月19日电(记者 陈杭)未来五年，北京市东城区将健全“区级统揽调度、片区街道联动协同、社区多点触达”的三级网络。深化全市首个居家养老服务标准化项目建设，统一关键环节服务规范。巩固社区养老服务驿站10分钟步行可达全覆盖成效，探索“物业+养老”“家政+养老”，把助餐、助浴等服务嵌入街巷邻里...",
-        "image": "",
-        "publishedAt": "2026-12-19T13:27:09.000Z",
         "source": "中新网"
       }
     ],
@@ -331,17 +331,25 @@
         "source": "BBC"
       },
       {
-        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-        "publishedAt": "2026-12-19T05:13:33.000Z",
+        "title": "US says thousands of Somali refugees could be deported",
+        "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+        "publishedAt": "2026-12-19T07:27:23.000Z",
         "source": "BBC"
       }
     ],
     "worldBusiness": [
       {
-        "title": "How Walmart’s image makeover won over shoppers",
+        "title": "‘Dunesday’ on track to smash box office records",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmZkdOazFaNW5SMXg3NjdtYTNObzBGdXhpcVB0MUQyWV9DYVoteVd4b0czQl95QjhzRGh5NFF2cW90MjBRaW1jVVh1N2ltbDExN00zdGZRZVpVYzJHa2xyMU5yYjlCVk1pc2dacURjRWhfRExQTWlaTWZkT2xzXzQ?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-19T18:25:35.000Z",
+        "source": "CNN"
+      },
+      {
+        "title": "Americans have moved on from hating Walmart. Here’s why",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjBkVG52ODByWkFJWWFrU204TU1vX0ZFekJkc0pMX2NsdVhucEZZTlZnZmtuUWNMX2FjVDFFSU9IWmtWVkRydG00VXF0ZTVhRTRWZXd2NU5RaVlGamZ5eVpyWjNzdmxXd0JDb21nZG9NRjRWM2pPYnhLbjN0eWhjRQ?oc=5",
         "summary": "",
         "image": "",
@@ -371,14 +379,6 @@
         "image": "",
         "publishedAt": "2026-12-18T17:00:35.000Z",
         "source": "CNN"
-      },
-      {
-        "title": "We have never seen this many cyber-attacks. This is why they're happening",
-        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-        "publishedAt": "2026-12-18T16:25:48.000Z",
-        "source": "BBC"
       }
     ],
     "worldTech": [
@@ -499,15 +499,64 @@
         "source": "BBC"
       },
       {
-        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-        "publishedAt": "2026-12-19T05:13:33.000Z",
+        "title": "US says thousands of Somali refugees could be deported",
+        "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+        "publishedAt": "2026-12-19T07:27:23.000Z",
         "source": "BBC"
       }
     ],
-    "nba": []
+    "nba": [
+      {
+        "title": "NBA trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
+        "link": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+        "summary": "Brian Windhorst and Tim MacMahon canvass the league on Aaron Gordon trade aftermath and Cleveland's options before the deadline.",
+        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761348_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-19T22:26:44.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Trade deadline: Next steps for Denver, LA and every team",
+        "link": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+        "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets.",
+        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fnba_bobby_marks_trade_preview_new_16x9.jpg",
+        "publishedAt": "2026-12-19T22:26:44.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Injury-ravaged Thunder lose Mitchell for year with torn ACL, MCL",
+        "link": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
+        "summary": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee.",
+        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1761820_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-19T22:11:21.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
+        "link": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
+        "summary": "The Knicks' starting five, long a source of championship strength for the franchise, was called out after coach Mike Brown watched his club lose to th...",
+        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1761876_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-19T22:11:21.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Sources: Knicks coaches, staffers have now all received rings",
+        "link": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings",
+        "summary": "All Knicks coaches and staffers have now received their 2026 NBA championship rings, after months of delay for some, sources told ESPN.",
+        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1762119_1024x576_16%2D9.jpg",
+        "publishedAt": "2026-12-19T22:11:21.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
+        "link": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
+        "summary": "Denver's newly acquired trio of veterans are set to make their Nuggets debuts Saturday night against the Lakers.",
+        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1762038_1024x576_16%2D9.jpg",
+        "publishedAt": "2026-12-19T22:11:21.000Z",
+        "source": "ESPN"
+      }
+    ]
   },
   "nbaScoreboard": {
     "date": "2026-12-19",
